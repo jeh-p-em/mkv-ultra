@@ -580,7 +580,7 @@ while IFS= read -r -d '' source_file; do
     )
 
     subtitle_args=()
-    subtitle_index=1
+    subtitle_index=0
     while IFS= read -r subtitle_codec; do
         case "$subtitle_codec" in
             "mov_text")
